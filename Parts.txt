@@ -1,0 +1,11 @@
+Arduino Uno R3
+
+IR receiver module (e.g., VS1838B or HX1838)
+
+Any TV/DVD/AC remote that uses IR
+
+1× LED (output indicator)
+
+220 Ω resistor
+
+Breadboard + jumper wires
